@@ -6,4 +6,3 @@ for i in range(1, 7):
         missing_number = i
 
 print(missing_number)
-
